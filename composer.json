@@ -5,13 +5,13 @@
   "license": "proprietary",
   "autoload": {
     "psr-4": {
-      "YourName\\DemoUtility\\": "src/"
+      "Kafi\\DemoUtility\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "prosanjit404\\DemoUtility\\DemoUtilityServiceProvider"
+        "Kafi\\DemoUtility\\DemoUtilityServiceProvider"
       ]
     }
   },
