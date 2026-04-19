@@ -1,24 +1,22 @@
 {
-  "name": "kafi/demo-utility",
-  "description": "A tiny demo Laravel package for learning package development",
+  "name": "prosanjit404/demo-utility",
+  "description": "A tiny Laravel package",
   "type": "library",
   "license": "proprietary",
   "autoload": {
     "psr-4": {
-      "Kafi\\DemoUtility\\": "src/"
+      "YourName\\DemoUtility\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "Kafi\\DemoUtility\\DemoUtilityServiceProvider"
+        "prosanjit404\\DemoUtility\\DemoUtilityServiceProvider"
       ]
     }
   },
   "require": {
     "php": "^8.2",
     "illuminate/support": "^11.0|^12.0|^13.0"
-  },
-  "minimum-stability": "stable",
-  "prefer-stable": true
+  }
 }
